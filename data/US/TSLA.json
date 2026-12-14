@@ -4,22 +4,14 @@
   "englishName": "Tesla",
   "market": "US",
   "currency": "USD",
-  "price": 349.17,
-  "change": -96.74,
-  "changePct": -21.69,
-  "open": 345.82,
-  "high": 352.95,
-  "low": 343.6,
-  "volume": 31088557,
+  "price": 362.57,
+  "change": -66.95,
+  "changePct": -15.59,
+  "open": 357.21,
+  "high": 370.55,
+  "low": 349.03,
+  "volume": 42531914,
   "candles": [
-    {
-      "time": "2025-12-15",
-      "open": 469.44,
-      "high": 481.77,
-      "low": 467.66,
-      "close": 475.31,
-      "volume": 114542200
-    },
     {
       "time": "2025-12-16",
       "open": 472.21,
@@ -2011,6 +2003,14 @@
       "low": 343.6,
       "close": 349.17,
       "volume": 31165600
+    },
+    {
+      "time": "2026-12-14",
+      "open": 357.21,
+      "high": 370.55,
+      "low": 349.03,
+      "close": 362.57,
+      "volume": 42531914
     }
   ],
   "fundamentals": {
@@ -2025,5 +2025,5 @@
     "high52w": 299,
     "low52w": 138
   },
-  "updatedAt": "2026-12-12T11:10:04.606Z"
+  "updatedAt": "2026-12-14T23:30:31.131Z"
 }

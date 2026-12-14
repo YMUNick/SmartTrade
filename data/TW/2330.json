@@ -4,22 +4,14 @@
   "englishName": "TSMC",
   "market": "TW",
   "currency": "TWD",
-  "price": 2010,
-  "change": -100,
-  "changePct": -4.74,
-  "open": 2010,
-  "high": 2035,
-  "low": 2000,
-  "volume": 39832879,
+  "price": 2050,
+  "change": 40,
+  "changePct": 1.99,
+  "open": 2045,
+  "high": 2080,
+  "low": 2030,
+  "volume": 29130867,
   "candles": [
-    {
-      "time": "2025-12-01",
-      "open": 1445,
-      "high": 1445,
-      "low": 1410,
-      "close": 1410,
-      "volume": 33722188
-    },
     {
       "time": "2025-12-02",
       "open": 1430,
@@ -2011,6 +2003,14 @@
       "low": 2000,
       "close": 2010,
       "volume": 39832879
+    },
+    {
+      "time": "2026-12-14",
+      "open": 2045,
+      "high": 2080,
+      "low": 2030,
+      "close": 2050,
+      "volume": 29130867
     }
   ],
   "fundamentals": {
@@ -2025,5 +2025,5 @@
     "high52w": 1120,
     "low52w": 780
   },
-  "updatedAt": "2026-12-12T11:09:57.149Z"
+  "updatedAt": "2026-12-14T23:30:22.080Z"
 }
