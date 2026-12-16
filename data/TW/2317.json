@@ -4,22 +4,14 @@
   "englishName": "Hon Hai",
   "market": "TW",
   "currency": "TWD",
-  "price": 206,
-  "change": -3,
-  "changePct": -1.44,
-  "open": 206,
-  "high": 209.5,
-  "low": 205,
-  "volume": 25939424,
+  "price": 212,
+  "change": 6,
+  "changePct": 2.91,
+  "open": 202,
+  "high": 212,
+  "low": 201,
+  "volume": 51137098,
   "candles": [
-    {
-      "time": "2025-12-03",
-      "open": 225,
-      "high": 230,
-      "low": 225,
-      "close": 227,
-      "volume": 53110402
-    },
     {
       "time": "2025-12-04",
       "open": 230,
@@ -2011,6 +2003,14 @@
       "low": 205,
       "close": 206,
       "volume": 25939424
+    },
+    {
+      "time": "2026-12-16",
+      "open": 202,
+      "high": 212,
+      "low": 201,
+      "close": 212,
+      "volume": 51137098
     }
   ],
   "fundamentals": {
@@ -2025,5 +2025,5 @@
     "high52w": 234,
     "low52w": 155
   },
-  "updatedAt": "2026-12-16T01:35:39.055Z"
+  "updatedAt": "2026-12-16T09:30:21.594Z"
 }
