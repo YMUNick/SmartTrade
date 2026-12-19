@@ -4,22 +4,14 @@
   "englishName": "NVIDIA",
   "market": "US",
   "currency": "USD",
-  "price": 137.77,
-  "change": -56.03,
-  "changePct": -28.91,
-  "open": 130.41,
-  "high": 138.46,
-  "low": 130.39,
-  "volume": 382040245,
+  "price": 141.22,
+  "change": -45.64,
+  "changePct": -24.42,
+  "open": 137.65,
+  "high": 141.72,
+  "low": 134.57,
+  "volume": 375444553,
   "candles": [
-    {
-      "time": "2025-12-19",
-      "open": 176.67,
-      "high": 181.45,
-      "low": 176.34,
-      "close": 180.99,
-      "volume": 324925900
-    },
     {
       "time": "2025-12-22",
       "open": 183.92,
@@ -2010,7 +2002,15 @@
       "high": 138.46,
       "low": 130.35,
       "close": 137.77,
-      "volume": 386340900
+      "volume": 390900900
+    },
+    {
+      "time": "2026-12-18",
+      "open": 137.65,
+      "high": 141.71,
+      "low": 134.57,
+      "close": 141.22,
+      "volume": 375444553
     }
   ],
   "fundamentals": {
@@ -2025,5 +2025,5 @@
     "high52w": 152,
     "low52w": 46
   },
-  "updatedAt": "2026-12-18T11:38:43.021Z"
+  "updatedAt": "2026-12-19T00:31:31.289Z"
 }
