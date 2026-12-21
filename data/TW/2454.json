@@ -4,22 +4,14 @@
   "englishName": "MediaTek",
   "market": "TW",
   "currency": "TWD",
-  "price": 3630,
-  "change": 20,
-  "changePct": 0.55,
-  "open": 3735,
-  "high": 3790,
-  "low": 3570,
-  "volume": 11111615,
+  "price": 3830,
+  "change": 200,
+  "changePct": 5.51,
+  "open": 3670,
+  "high": 3865,
+  "low": 3630,
+  "volume": 9601713,
   "candles": [
-    {
-      "time": "2025-12-08",
-      "open": 1430,
-      "high": 1440,
-      "low": 1405,
-      "close": 1440,
-      "volume": 6112182
-    },
     {
       "time": "2025-12-09",
       "open": 1435,
@@ -2011,6 +2003,14 @@
       "low": 3570,
       "close": 3630,
       "volume": 11111615
+    },
+    {
+      "time": "2026-12-21",
+      "open": 3670,
+      "high": 3865,
+      "low": 3630,
+      "close": 3830,
+      "volume": 9601713
     }
   ],
   "fundamentals": {
@@ -2025,5 +2025,5 @@
     "high52w": 1515,
     "low52w": 980
   },
-  "updatedAt": "2026-12-19T00:31:30.732Z"
+  "updatedAt": "2026-12-21T13:34:47.946Z"
 }

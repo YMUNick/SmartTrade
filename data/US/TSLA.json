@@ -5,12 +5,12 @@
   "market": "US",
   "currency": "USD",
   "price": 393.33,
-  "change": -8.66,
-  "changePct": -2.15,
-  "open": 375.46,
+  "change": -11.02,
+  "changePct": -2.73,
+  "open": 375.5,
   "high": 393.82,
   "low": 374.59,
-  "volume": 57128895,
+  "volume": 57381647,
   "candles": [
     {
       "time": "2025-12-22",
@@ -2006,11 +2006,11 @@
     },
     {
       "time": "2026-12-18",
-      "open": 375.46,
+      "open": 375.5,
       "high": 393.82,
       "low": 374.59,
       "close": 393.33,
-      "volume": 57128895
+      "volume": 57212900
     }
   ],
   "fundamentals": {
@@ -2025,5 +2025,5 @@
     "high52w": 299,
     "low52w": 138
   },
-  "updatedAt": "2026-12-19T00:31:30.991Z"
+  "updatedAt": "2026-12-21T13:34:48.103Z"
 }
