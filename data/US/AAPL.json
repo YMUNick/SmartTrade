@@ -4,13 +4,13 @@
   "englishName": "Apple",
   "market": "US",
   "currency": "USD",
-  "price": 342.01,
-  "change": 69.6,
-  "changePct": 25.55,
+  "price": 341.54,
+  "change": 74.55,
+  "changePct": 27.87,
   "open": 336.2,
-  "high": 342.59,
-  "low": 336.11,
-  "volume": 37752338,
+  "high": 345.6,
+  "low": 340.72,
+  "volume": 32482204,
   "candles": [
     {
       "time": "2025-12-23",
@@ -2010,7 +2010,7 @@
       "high": 342.59,
       "low": 336,
       "close": 342.01,
-      "volume": 38697300
+      "volume": 39083800
     }
   ],
   "fundamentals": {
@@ -2025,5 +2025,5 @@
     "high52w": 237,
     "low52w": 164
   },
-  "updatedAt": "2026-12-22T12:59:30.274Z"
+  "updatedAt": "2026-12-23T01:25:47.859Z"
 }
