@@ -5,11 +5,11 @@
   "market": "US",
   "currency": "USD",
   "price": 393.52,
-  "change": -10.47,
-  "changePct": -2.59,
+  "change": -1.71,
+  "changePct": -0.43,
   "open": 399.25,
   "high": 399.41,
-  "low": 393,
+  "low": 393.03,
   "volume": 13762933,
   "candles": [
     {
@@ -2025,5 +2025,5 @@
     "high52w": 299,
     "low52w": 138
   },
-  "updatedAt": "2026-12-25T12:39:58.886Z"
+  "updatedAt": "2026-12-26T01:13:06.208Z"
 }

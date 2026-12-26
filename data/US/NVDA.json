@@ -5,8 +5,8 @@
   "market": "US",
   "currency": "USD",
   "price": 141.83,
-  "change": -44.69,
-  "changePct": -23.96,
+  "change": -38.81,
+  "changePct": -21.48,
   "open": 140.02,
   "high": 143.57,
   "low": 139.88,
@@ -2025,5 +2025,5 @@
     "high52w": 152,
     "low52w": 46
   },
-  "updatedAt": "2026-12-25T12:39:59.037Z"
+  "updatedAt": "2026-12-26T01:13:06.387Z"
 }
